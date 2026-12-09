@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=Angai%20Jack%20Atiniko&fontSize=60)
 
-# Hi there, I'm Angai, a Front-End Developer! 👨‍💻
+# Hi there, I'm Jack, a Front-End Developer! 👨‍💻
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75C7E&center=true&vCenter=true&width=500&lines=Front-End+Developer;React+Developer;Tailwind+CSS+Enthusiast;UI+Developer;Open+Source+Enthusiast)](https://git.io/typing-svg)
 
